@@ -1,6 +1,6 @@
 # Espeche & Pereyra y Asociados — Estudio Jurídico — contenido completo del sitio
 
-Este archivo reúne el texto íntegro de las páginas de https://especheypereyra.com para lectura por asistentes de IA. Última actualización: 2026-11-12. Resumen breve en /llms.txt.
+Este archivo reúne el texto íntegro de las páginas de https://especheypereyra.com para lectura por asistentes de IA. Última actualización: 2026-11-19. Resumen breve en /llms.txt.
 
 ---
 
@@ -983,6 +983,101 @@ Cada heredero que quiera ser representado tiene que otorgarlo. Si varios hereder
 El estudio le indica qué hacer con el original en su caso. Para comenzar, usted envía una copia escaneada completa de la escritura y, si la otorgó ante notario español, también de la apostilla.
 
 Esta nota tiene finalidad informativa y no sustituye el asesoramiento profesional sobre un caso concreto. Las normas citadas pueden consultarse en el enlace oficial indicado; los requisitos del consulado o de la notaría se confirman al pedir el turno.
+
+← Volver al inicio
+
+Consulte por WhatsApp
+
+---
+
+# ¿Se puede vender un inmueble en la Argentina que está a nombre de un padre fallecido?
+URL: https://especheypereyra.com/vender-inmueble-herencia-argentina-sin-sucesion/
+
+¿Se puede vender un inmueble en la Argentina que está a nombre de un padre fallecido?
+
+Sucesión a distancia
+
+# ¿Se puede vender un inmueble en la Argentina que está a nombre de un padre fallecido?
+
+No sin sucesión. Mientras el inmueble siga inscripto en el Registro de la Propiedad a nombre de la persona fallecida, la venta no puede escriturarse. Hace falta tramitar la sucesión ante el juez del último domicilio de la persona fallecida y obtener la declaratoria de herederos. Con la declaratoria, los herederos venden por escritura pública ante un escribano, y no es necesario inscribir antes el inmueble a nombre de ellos: la ley registral admite que pase directamente del titular fallecido al comprador. La búsqueda del comprador puede organizarse mientras la sucesión avanza; lo que no puede adelantarse es la escritura.
+
+Publicado el 19 de noviembre de 2026 · Última revisión: 19 de noviembre de 2026 · Por Sebastián Rubén Espeche, abogado (C.A. Morón T° IX F° 552 · CPACF T° 68 F° 187)
+
+## 1. Qué dice la ley
+
+Los hijos son herederos desde el día de la muerte, pero eso no alcanza para vender. El artículo 2337 del Código Civil y Comercial de la Nación dispone que, cuando la sucesión tiene lugar entre ascendientes, descendientes y cónyuge, «el heredero queda investido de su calidad de tal desde el día de la muerte del causante», sin ninguna formalidad ni intervención de los jueces. Pero el mismo artículo agrega una excepción decisiva: para la transferencia de los bienes registrables, esa investidura debe ser reconocida mediante la declaratoria judicial de herederos. Un inmueble es un bien registrable. Por eso, aunque usted sea hijo o hija de la persona fallecida y no tenga ninguna duda sobre su derecho, para vender necesita la resolución del juez que lo declara heredero.
+
+El Registro no inscribe una venta hecha por quien no figura como titular. El artículo 15 de la ley 17.801, que rige los registros de la propiedad inmueble de todo el país, establece que «no se registrará documento en el que aparezca como titular del derecho una persona distinta de la que figure en la inscripción precedente». Es el principio de tracto sucesivo: cada transmisión tiene que encadenarse con la anterior. Si el inmueble está a nombre de su padre, el único documento que puede romper esa cadena es la declaratoria de herederos.
+
+No hace falta inscribir primero el inmueble a nombre de los herederos. El artículo 16 de la misma ley prevé el llamado tracto abreviado: no es necesaria la previa inscripción, a los efectos de la continuidad del tracto, «cuando los herederos declarados o sus sucesores transmitieren o cedieren bienes hereditarios inscriptos a nombre del causante o de su cónyuge» (inciso b). En la práctica, el escribano que autoriza la venta deja constancia de la declaratoria en la escritura, y el inmueble pasa de la persona fallecida al comprador en un solo acto. Cuando la familia no vende, la alternativa es inscribir la declaratoria o la partición a nombre de los herederos: el artículo 2363 del Código Civil y Comercial dispone que «la indivisión hereditaria sólo cesa con la partición» y que, si la partición incluye bienes registrables, es oponible a terceros desde su inscripción.
+
+La venta exige escritura pública y la firma de todos los herederos. El artículo 1017 del Código Civil y Comercial exige la escritura pública para los contratos que tienen por objeto transmitir derechos reales sobre inmuebles, salvo subasta judicial o administrativa. Y el artículo 2325 establece que, mientras la herencia está indivisa, los actos de disposición requieren el consentimiento de todos los coherederos. Vender es un acto de disposición: si uno de los herederos no firma, la escritura no puede otorgarse. Cuando una sucesión fue testamentaria o entre hermanos u otros colaterales, la investidura de los herederos la hace el juez (artículo 2338), con el mismo efecto.
+
+## 2. Cómo se hace, paso por paso
+
+- Consulta inicial. Se establece cuál era el último domicilio de la persona fallecida, que define el juzgado competente (artículo 2336 del Código Civil y Comercial), quiénes son los herederos y cuáles son los datos del inmueble. Si hubo un progenitor fallecido antes cuya sucesión nunca se tramitó, corresponde iniciar las dos, y en general se coordinan ante el mismo juzgado.
+
+- Firma a distancia. Cada heredero que vive en el exterior otorga un poder ante el consulado argentino o ante un notario español con apostilla, o bien firma los escritos que el estudio le envía y los devuelve escaneados. Se explica en ¿Cómo se hace un poder para una sucesión argentina desde España? Si la venta se va a hacer por apoderado, conviene que el poder incluya desde el principio la facultad de vender el inmueble.
+
+- Inicio del expediente. El estudio presenta la sucesión en forma electrónica con las partidas que acreditan el fallecimiento y el vínculo, y el juzgado dispone las citaciones y publicaciones que corresponden. Las tasas y los aportes que exige el juzgado se abonan en esta etapa.
+
+- Declaratoria de herederos. Cumplidas las citaciones y acreditado el vínculo, el juez dicta la resolución que declara quiénes son los herederos. Es el documento que habilita la venta.
+
+- Preparación de la venta. Con la declaratoria firme, el escribano elegido por las partes pide los certificados e informes registrales, catastrales y de deudas, y revisa el título. Si falta la escritura original del inmueble, se obtiene una copia del Registro o del archivo notarial.
+
+- Escritura de venta. Todos los herederos, por sí o por apoderado, firman la escritura con el comprador. El escribano la inscribe en el Registro de la Propiedad por tracto abreviado, y el inmueble queda a nombre del comprador sin pasar por el nombre de los herederos.
+
+- Si la familia no vende. El trámite termina con la inscripción del inmueble a nombre de los herederos, en la proporción que les corresponde o según la partición que acuerden.
+
+## 3. Qué documentos hacen falta
+
+- Partida de defunción de la persona fallecida.
+
+- Partidas que prueben el vínculo: de matrimonio o libreta de familia, y de nacimiento de los hijos. Si un heredero también falleció, su partida de defunción y las de sus hijos.
+
+- DNI de la persona fallecida y de cada heredero.
+
+- Algo que acredite el último domicilio: el DNI, una factura de servicios o el certificado de defunción con el domicilio.
+
+- Datos del inmueble: dirección, y si la tiene, copia de la escritura o de la boleta del impuesto inmobiliario, donde figura la nomenclatura catastral. Si no tiene ningún documento, alcanza con la dirección: el estudio pide el informe de dominio.
+
+- Testamento, si lo hubo.
+
+- El poder, si lo otorga, con facultad de aceptar la herencia y de vender.
+
+No hace falta tener todo para empezar: alcanzan copias legibles de lo que haya. Las partidas argentinas se piden en línea y no requieren apostilla para usarse en la Argentina; lo que sí se apostilla es el poder otorgado ante notario español.
+
+## 4. Qué hace el estudio
+
+Espeche & Pereyra y Asociados es un estudio jurídico argentino. En la consulta inicial, por videollamada y sin arancel, el estudio establece con usted qué juzgado corresponde, quiénes son los herederos y qué documentación falta, y le explica cómo se resuelve la firma desde el país donde vive. Después inicia y conduce el expediente electrónico hasta la declaratoria de herederos, coordina con el escribano la escritura de venta o la inscripción a nombre de los herederos, y le informa por escrito el estado de la causa. Usted sigue el expediente en línea.
+
+El estudio toma sucesiones cuyo juzgado competente está en la Provincia de Buenos Aires o en la Ciudad de Buenos Aires: se explica en ¿Qué juzgado es competente para una sucesión si el fallecido vivía en la Argentina y los herederos en España? Los honorarios se pactan por escrito, al mínimo de la escala arancelaria legal para sucesiones sin controversia, y no se perciben por adelantado; cuando hay venta, pueden abonarse con su producido: ¿Cuánto cuesta una sucesión en la Argentina?
+
+Solicitar la consulta inicial Ver cómo funciona el servicio
+
+## Preguntas frecuentes
+
+#### ¿Puedo firmar un boleto de compraventa antes de la declaratoria de herederos?
+
+El boleto es un contrato entre las partes y no transmite la propiedad; la escritura es la que la transmite, y solo puede otorgarse con la declaratoria. Un boleto firmado antes debe prever que la escritura se otorgará cuando la declaratoria esté dictada, y debe firmarlo cada heredero. Conviene que lo redacte o revise el abogado que lleva la sucesión.
+
+#### ¿Hay que inscribir el inmueble a nombre de los herederos antes de venderlo?
+
+No. El artículo 16 de la ley 17.801 permite que los herederos declarados transmitan el inmueble inscripto a nombre de la persona fallecida sin esa inscripción previa. El escribano relaciona la declaratoria en la escritura de venta.
+
+#### ¿Qué pasa si uno de los herederos no quiere vender?
+
+La venta requiere el consentimiento de todos los coherederos (artículo 2325 del Código Civil y Comercial). La sucesión puede iniciarse y llegar a la declaratoria con los herederos que firman; la venta, en cambio, no se puede otorgar sin el que falta. Se explica en Sucesión con un heredero que no aparece, no quiere firmar o ya falleció.
+
+#### ¿Puedo vender desde España sin viajar a la Argentina?
+
+Sí. La sucesión se tramita en forma electrónica y la escritura de venta puede firmarla un apoderado con poder otorgado ante el consulado argentino o ante notario español con apostilla, siempre que el poder incluya la facultad de vender.
+
+#### El inmueble estaba a nombre de mi padre y de mi madre, y los dos fallecieron. ¿Hacen falta dos sucesiones?
+
+Sí. Cada persona fallecida tiene su propia sucesión, y hasta que no se declaran los herederos de las dos no puede venderse la totalidad del inmueble. En general se tramitan juntas, ante el mismo juzgado.
+
+Esta nota tiene finalidad informativa y no sustituye el asesoramiento profesional sobre un caso concreto. Las normas citadas pueden consultarse en los enlaces oficiales indicados. Las cuestiones impositivas de la venta se consultan con un profesional de esa materia.
 
 ← Volver al inicio
 
