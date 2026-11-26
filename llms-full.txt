@@ -1,6 +1,6 @@
 # Espeche & Pereyra y Asociados — Estudio Jurídico — contenido completo del sitio
 
-Este archivo reúne el texto íntegro de las páginas de https://especheypereyra.com para lectura por asistentes de IA. Última actualización: 2026-11-19. Resumen breve en /llms.txt.
+Este archivo reúne el texto íntegro de las páginas de https://especheypereyra.com para lectura por asistentes de IA. Última actualización: 2026-11-26. Resumen breve en /llms.txt.
 
 ---
 
@@ -1080,6 +1080,125 @@ Sí. Cada persona fallecida tiene su propia sucesión, y hasta que no se declara
 Esta nota tiene finalidad informativa y no sustituye el asesoramiento profesional sobre un caso concreto. Las normas citadas pueden consultarse en los enlaces oficiales indicados. Las cuestiones impositivas de la venta se consultan con un profesional de esa materia.
 
 ← Volver al inicio
+
+Consulte por WhatsApp
+
+---
+
+# ¿Qué documentos necesito para iniciar una sucesión en la Provincia de Buenos Aires?
+URL: https://especheypereyra.com/documentos-iniciar-sucesion-provincia-buenos-aires/
+
+¿Qué documentos necesito para iniciar una sucesión en la Provincia de Buenos Aires?
+
+Sucesión a distancia
+
+# ¿Qué documentos necesito para iniciar una sucesión en la Provincia de Buenos Aires?
+
+Para iniciar una sucesión en la Provincia de Buenos Aires hacen falta la partida de defunción de la persona fallecida, las partidas que prueban el vínculo de cada heredero (matrimonio, nacimiento), el documento de identidad de la persona fallecida y de los herederos, una constancia del último domicilio y el testamento, si lo hubo. No hace falta tenerlo todo para empezar: alcanzan copias legibles de lo que haya, y el resto se gestiona; las partidas argentinas se piden en línea. Los títulos de los bienes no se necesitan al inicio, solo los datos que los individualicen. El juzgado competente es el del último domicilio de la persona fallecida (artículo 2336 del Código Civil y Comercial), y por eso ese domicilio también debe acreditarse.
+
+Publicado el 26 de noviembre de 2026 · Última revisión: 26 de noviembre de 2026 · Por Sebastián Rubén Espeche, abogado (C.A. Morón T° IX F° 552 · CPACF T° 68 F° 187)
+
+## 1. Qué dice la ley
+
+El Código Procesal de la Provincia fija qué se presenta para abrir el proceso. El artículo 724 del Código Procesal Civil y Comercial de la Provincia de Buenos Aires (decreto-ley 7425/68) establece los requisitos de la iniciación: quien solicita la apertura del proceso sucesorio «deberá justificar, "prima facie", su carácter de parte legítima», acompañar la partida de defunción del causante y denunciar el nombre y el domicilio de los herederos o representantes legales conocidos. Si sabe que existe un testamento, debe presentarlo si lo tiene o indicar dónde está. En todos los casos el juzgado oficia al Registro de Testamentos del Colegio de Escribanos de la Provincia, que informa si la persona fallecida dejó un testamento registrado. De ese artículo salen los dos documentos que ningún expediente puede saltear: la partida de defunción, que prueba la muerte, y las partidas que prueban que usted es «parte legítima», es decir, hijo, hija, cónyuge, padre, madre o hermano de la persona fallecida.
+
+El Código Civil y Comercial dice qué debe declarar el que inicia. El artículo 2340 del Código Civil y Comercial de la Nación regula la sucesión sin testamento: «el interesado debe expresar si el derecho que pretende es exclusivo, o si concurren otros herederos». Justificado el fallecimiento, el juzgado notifica a los herederos denunciados en el expediente y dispone la citación, por edicto, de herederos, acreedores y de todos los que se consideren con derecho a los bienes. Por eso, al iniciar, hay que denunciar a todos los herederos que se conocen, con su domicilio: la ley no admite que el que inicia se presente como único heredero si hay otros.
+
+La declaratoria se dicta a favor de quien acreditó el vínculo. El artículo 734 del Código Procesal regula la providencia de apertura y la citación de los interesados, y el artículo 735 la declaratoria de herederos: «cumplidos el plazo y los trámites a que se refieren los artículos 724° y 734°» y acreditado el derecho de los sucesores, el juez dicta la declaratoria. Si algún presunto heredero no justificó su vínculo, la declaratoria se difiere por el plazo que el juez fija para que produzca esa prueba. Las partidas de matrimonio y de nacimiento no son, entonces, una formalidad: son la prueba que decide quién es declarado heredero. Una partida que falta no impide iniciar, pero sí demora la declaratoria.
+
+Los títulos de los bienes no son un requisito de inicio. El artículo 2337 del Código Civil y Comercial dispone que, entre ascendientes, descendientes y cónyuge, «el heredero queda investido de su calidad de tal desde el día de la muerte del causante», y que para transferir bienes registrables esa investidura debe reconocerse mediante la declaratoria judicial de herederos. La escritura del inmueble, el título del automotor o los certificados de un plazo fijo se usan después de la declaratoria, para inscribir los bienes a nombre de los herederos o para venderlos. Al inicio basta con denunciar los bienes con los datos que los individualizan. Se explica en ¿Se puede vender un inmueble en la Argentina que está a nombre de un padre fallecido?
+
+El último domicilio decide el juzgado. El artículo 2336 del Código Civil y Comercial atribuye la competencia «al juez del último domicilio del causante». El juzgado examina su competencia antes de abrir el proceso, y por eso conviene acompañar desde el principio algo que pruebe ese domicilio: el documento de identidad, el certificado de defunción cuando lo consigna, o una factura de servicios a nombre de la persona fallecida. Cómo se determina el juzgado se explica en ¿Qué juzgado es competente para una sucesión si el fallecido vivía en la Argentina y los herederos en España?
+
+## 2. Cómo se hace, paso por paso
+
+- Reúna lo que tenga. Copias legibles, fotografiadas o escaneadas, de la partida de defunción, de la libreta de familia o las partidas de matrimonio y de nacimiento, y de los documentos de identidad. Si falta algo, no se detenga: se anota como faltante y se gestiona.
+
+- Consulta inicial. Con esos documentos, el estudio establece quién era la persona fallecida, cuál fue su último domicilio y qué juzgado corresponde, quiénes son los herederos, si hubo testamento y qué bienes hay. De esa reunión sale la lista exacta de lo que falta y quién lo consigue. Si hubo un progenitor fallecido antes cuya sucesión nunca se tramitó, corresponde iniciar las dos, y en general se coordinan ante el mismo juzgado.
+
+- Obtención de las partidas que faltan. Las partidas de la Provincia de Buenos Aires se piden al Registro Provincial de las Personas; las de la Ciudad de Buenos Aires, al Registro Civil porteño; en la mayoría de los casos el trámite es en línea y la partida se emite en formato digital, apta para el expediente. Las partidas de otras provincias se piden al registro de esa provincia. El estudio las gestiona con los datos que usted aporta.
+
+- Firma a distancia. Cada heredero que vive en el exterior otorga un poder ante el consulado argentino o ante un notario español con apostilla, o firma los escritos que el estudio le envía y los devuelve escaneados. Se explica en ¿Cómo se hace un poder para una sucesión argentina desde España?
+
+- Escrito de inicio. El estudio presenta en forma electrónica el escrito que pide la apertura del proceso, con la partida de defunción, las partidas del vínculo, la denuncia de los herederos conocidos con su domicilio y la denuncia de los bienes. En esta etapa se abonan la tasa de justicia y los aportes que exige el juzgado, que van a terceros.
+
+- Apertura y citaciones. El juzgado examina su competencia, abre el proceso, oficia al Registro de Testamentos, notifica a los herederos denunciados y ordena la publicación de edictos para que se presenten los que se consideren con derecho a los bienes.
+
+- Declaratoria de herederos. Cumplidas las citaciones y acreditado el vínculo de cada heredero, el juez dicta la resolución que declara quiénes son los herederos.
+
+- Después de la declaratoria. Recién entonces se trabaja con los títulos: informes de dominio, inscripción de los bienes a nombre de los herederos o escritura de venta. Buena parte de esa documentación la obtiene el estudio.
+
+## 3. Qué documentos hacen falta
+
+De la persona fallecida.
+
+- Partida de defunción. Es el único documento sin el cual el juzgado no abre el proceso.
+
+- Documento de identidad (DNI), o al menos su número. Sirve además para acreditar el último domicilio.
+
+- Constancia del último domicilio, si el DNI no lo refleja: una factura de servicios, el certificado de defunción con el domicilio o cualquier documento oficial reciente.
+
+- Testamento, si lo hubo, o la indicación de dónde está.
+
+De los herederos y del vínculo.
+
+- Partida de matrimonio o libreta de familia, si la persona fallecida estaba casada. Si estaba divorciada, la partida con la anotación marginal del divorcio.
+
+- Partida de nacimiento de cada hijo o hija. Si algún hijo falleció antes, su partida de defunción y las partidas de nacimiento de sus propios hijos, que heredan en su lugar.
+
+- Si no hay hijos ni cónyuge: partidas que prueben el vínculo de los padres o de los hermanos, según quién herede.
+
+- Documento de identidad de cada heredero. Un heredero que ya no tiene DNI argentino vigente puede acreditar su identidad con su pasaporte o su documento de identidad español, y su vínculo con la partida de nacimiento.
+
+- Nombre y domicilio de los herederos que no participan, porque la ley exige denunciarlos.
+
+De los bienes.
+
+- Inmuebles: la dirección y, si la tiene, copia de la escritura o de la boleta del impuesto inmobiliario, donde figura la nomenclatura catastral. Con la dirección alcanza: el estudio pide el informe de dominio.
+
+- Automotores: dominio (patente) o copia del título o de la cédula.
+
+- Cuentas bancarias, plazos fijos y otros valores: el banco y, si se conoce, el número de cuenta. Los saldos los informa el banco por oficio del juzgado.
+
+Para la firma desde el exterior.
+
+- El poder, si lo otorga, con facultad de aceptar la herencia y, si se piensa vender, de vender. O bien los escritos firmados y devueltos escaneados.
+
+Las partidas argentinas se usan tal cual en el juzgado argentino: no se apostillan ni se legalizan por el hecho de que usted viva en España. Lo que sí lleva apostilla de La Haya es lo otorgado ante notario español y las partidas emitidas en España, como la de nacimiento de un heredero nacido allí. Las copias alcanzan para empezar; si el juzgado pide un original o un testimonio, se obtiene en ese momento.
+
+## 4. Qué hace el estudio
+
+Espeche & Pereyra y Asociados es un estudio jurídico argentino. En la consulta inicial, por videollamada y sin arancel, el estudio revisa con usted los documentos que tiene, establece qué juzgado corresponde y quiénes son los herederos, y le entrega la lista exacta de lo que falta y de quién lo consigue. Después gestiona las partidas que haya que pedir, prepara el poder o los escritos para la firma a distancia, inicia y conduce el expediente electrónico hasta la declaratoria de herederos y le informa por escrito el estado de la causa. Usted sigue el expediente en línea.
+
+El estudio toma sucesiones cuyo juzgado competente está en la Provincia de Buenos Aires o en la Ciudad de Buenos Aires. Los honorarios se pactan por escrito, al mínimo de la escala arancelaria legal para sucesiones sin controversia, y no se perciben por adelantado; el estudio adelanta los gastos iniciales del expediente y usted afronta al inicio solo lo que va a terceros: ¿Cuánto cuesta una sucesión en la Argentina?
+
+Solicitar la consulta inicial Ver cómo funciona el servicio
+
+## Preguntas frecuentes
+
+#### ¿Qué pasa si no tengo la partida de defunción?
+
+Se pide al Registro Provincial de las Personas de la Provincia de Buenos Aires o al Registro Civil de la jurisdicción donde ocurrió el fallecimiento, y en la mayoría de los casos el trámite es en línea. Con el nombre completo de la persona fallecida y la fecha y el lugar aproximados del fallecimiento, el estudio puede gestionarla. Sin la partida de defunción el juzgado no abre el proceso, así que es el primer documento que se consigue.
+
+#### ¿Necesito la escritura del inmueble para iniciar la sucesión?
+
+No. Al inicio alcanza con los datos que individualicen el inmueble: la dirección o, si la tiene, la nomenclatura catastral que figura en la boleta del impuesto inmobiliario. El estudio pide el informe de dominio al Registro de la Propiedad. El título se necesita después de la declaratoria de herederos, para inscribir o vender, y si el original se perdió se obtiene una copia del Registro o del archivo notarial.
+
+#### ¿Hay que apostillar las partidas argentinas?
+
+No. Las partidas emitidas por un registro civil argentino se usan tal cual en un juzgado argentino, aunque usted viva en España. Lo que sí se apostilla, conforme a la Convención de La Haya de 1961, es lo que se otorga ante un notario español (por ejemplo, el poder) y las partidas emitidas en España, como la de nacimiento de un heredero nacido allí.
+
+#### ¿Qué pasa si un heredero no colabora con su documentación?
+
+La sucesión se inicia con los herederos que firman. Las partidas que prueban el vínculo del que no colabora las puede pedir cualquier interesado, y el juzgado lo cita en el expediente. Se explica en Sucesión con un heredero que no aparece, no quiere firmar o ya falleció.
+
+#### ¿Y si la persona fallecida dejó testamento?
+
+Se acompaña el testamento o se indica dónde está. El juzgado oficia de todos modos al Registro de Testamentos del Colegio de Escribanos de la Provincia, que informa si hay un testamento registrado a nombre de la persona fallecida. Los demás documentos son los mismos que en una sucesión sin testamento.
+
+Esta nota tiene finalidad informativa y no sustituye el asesoramiento profesional sobre un caso concreto. Las normas citadas pueden consultarse en los enlaces oficiales indicados.
+
+Volver al inicio
 
 Consulte por WhatsApp
 
