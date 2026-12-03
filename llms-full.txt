@@ -1,6 +1,6 @@
 # Espeche & Pereyra y Asociados — Estudio Jurídico — contenido completo del sitio
 
-Este archivo reúne el texto íntegro de las páginas de https://especheypereyra.com para lectura por asistentes de IA. Última actualización: 2026-11-26. Resumen breve en /llms.txt.
+Este archivo reúne el texto íntegro de las páginas de https://especheypereyra.com para lectura por asistentes de IA. Última actualización: 2026-12-03. Resumen breve en /llms.txt.
 
 ---
 
@@ -1195,6 +1195,111 @@ La sucesión se inicia con los herederos que firman. Las partidas que prueban el
 #### ¿Y si la persona fallecida dejó testamento?
 
 Se acompaña el testamento o se indica dónde está. El juzgado oficia de todos modos al Registro de Testamentos del Colegio de Escribanos de la Provincia, que informa si hay un testamento registrado a nombre de la persona fallecida. Los demás documentos son los mismos que en una sucesión sin testamento.
+
+Esta nota tiene finalidad informativa y no sustituye el asesoramiento profesional sobre un caso concreto. Las normas citadas pueden consultarse en los enlaces oficiales indicados.
+
+Volver al inicio
+
+Consulte por WhatsApp
+
+---
+
+# Una sucesión iniciada hace años en la Argentina quedó parada: ¿se puede retomar?
+URL: https://especheypereyra.com/retomar-sucesion-parada-argentina/
+
+Una sucesión iniciada hace años en la Argentina quedó parada: ¿se puede retomar?
+
+Sucesión a distancia
+
+# Una sucesión iniciada hace años en la Argentina quedó parada: ¿se puede retomar?
+
+Sí. Una sucesión que quedó parada en la Argentina se puede retomar cualquiera sea el tiempo transcurrido: el Código Procesal de la Provincia de Buenos Aires excluye a los procesos sucesorios de la caducidad de la instancia (artículo 313), de modo que el expediente no se extingue por inactividad. Se ubica el expediente en el juzgado del último domicilio de la persona fallecida (artículo 2336 del Código Civil y Comercial), se pide el desarchivo si fue archivado, se revisa en qué etapa quedó y qué falta, y se continúa desde ahí, con el mismo abogado o con otro. Lo que ya se hizo conserva en general su validez. Usted puede hacerlo desde España sin viajar.
+
+Publicado el 3 de diciembre de 2026 · Última revisión: 3 de diciembre de 2026 · Por Sebastián Rubén Espeche, abogado (C.A. Morón T° IX F° 552 · CPACF T° 68 F° 187)
+
+## 1. Qué dice la ley
+
+Las sucesiones no caducan. En los juicios contenciosos, el abandono del trámite durante cierto tiempo produce la caducidad de la instancia: el expediente se da por terminado y hay que empezar de nuevo. El artículo 313 del Código Procesal Civil y Comercial de la Provincia de Buenos Aires (decreto-ley 7425/68) excluye expresamente de esa sanción a los procesos sucesorios: «No se producirá la caducidad: [...] 2°) En los procesos sucesorios, de concurso, y, en general, en los voluntarios, salvo que en ellos se suscitare controversia». La razón es que la sucesión no es un pleito entre partes sino un trámite que ordena la transmisión de los bienes; nadie pierde su derecho porque el expediente haya quedado quieto. La salvedad final importa: si dentro de la sucesión se abrió una disputa entre herederos (por ejemplo, sobre la validez de un testamento o sobre quién tiene derecho), ese incidente contencioso sí puede caducar, pero la sucesión principal continúa.
+
+El derecho a la herencia no se pierde por el paso del tiempo. El artículo 2337 del Código Civil y Comercial de la Nación dispone que, entre ascendientes, descendientes y cónyuge, «el heredero queda investido de su calidad de tal desde el día de la muerte del causante, sin ninguna formalidad o intervención de los jueces». Lo que falta cuando la sucesión quedó parada no es el derecho, sino el reconocimiento judicial que la ley exige para transferir bienes registrables: la declaratoria de herederos. El artículo 735 del Código Procesal provincial establece que, cumplidos los trámites de apertura y citación y acreditado el derecho de los sucesores, el juez dicta la declaratoria. No fija un límite temporal para pedirla.
+
+El expediente sigue en el mismo juzgado. El artículo 2336 del Código Civil y Comercial atribuye la competencia «al juez del último domicilio del causante». Una sucesión parada no se reinicia en otro lugar: se continúa ante el juzgado donde fue radicada. Si usted no sabe cuál es, el último domicilio de la persona fallecida indica el departamento judicial y, con el nombre completo, el expediente se localiza en el sistema de consulta de la Suprema Corte de la Provincia de Buenos Aires o, para la Ciudad de Buenos Aires, en el del Poder Judicial de la Nación. Cómo se determina el juzgado se explica en ¿Qué juzgado es competente para una sucesión si el fallecido vivía en la Argentina y los herederos en España?
+
+Se puede continuar con otro abogado. El artículo 53 del Código Procesal provincial regula la cesación de la representación: cesa «por revocación expresa del mandato en el expediente», caso en el cual el heredero «deberá comparecer por sí o constituir nuevo apoderado», y también por renuncia del apoderado, que debe continuar las gestiones hasta que venza el plazo que el juez fije para reemplazarlo. Si el abogado anterior actuaba solo como patrocinante, sin poder, alcanza con presentar el próximo escrito con la firma del nuevo letrado (artículo 56, patrocinio obligatorio). El abogado anterior conserva el derecho a que se regulen sus honorarios por la tarea que cumplió; es una cuestión separada que no impide continuar el trámite.
+
+Lo que se hizo, sirve. Las partidas agregadas, los edictos publicados, los oficios contestados y las resoluciones dictadas conservan su validez; el expediente no se vuelve a foja cero. Lo que el juzgado suele exigir al reanudar es la actualización de algunos informes y la intervención de los herederos de quien falleció mientras el trámite estaba parado. El artículo 53 también prevé ese supuesto: por muerte del poderdante, el apoderado «continuará ejerciendo su personería hasta que los herederos o representante legal tomen la intervención que les corresponda en el proceso».
+
+## 2. Cómo se hace, paso por paso
+
+- Reúna lo que tenga del expediente. La carátula, el número, el juzgado, el nombre del abogado que intervino, cualquier escrito, cédula o resolución, aunque sea de hace muchos años. Si no tiene nada, alcanza con el nombre completo de la persona fallecida y su último domicilio.
+
+- Localización del expediente. El estudio lo busca en el sistema de consulta de la Suprema Corte provincial o del Poder Judicial de la Nación. Los expedientes anteriores a la tramitación electrónica suelen estar en papel en el archivo del departamento judicial: se pide al juzgado el desarchivo y la remisión, y en muchos casos su digitalización.
+
+- Lectura y diagnóstico. El estudio lee el expediente completo y establece en qué etapa quedó: iniciado sin apertura; abierto sin edictos; edictos publicados sin declaratoria; declaratoria dictada sin inscripción de los bienes; o inscripción pendiente de un oficio. De esa lectura sale un informe escrito con lo que falta y quién lo consigue.
+
+- Actualización de las partes. Si falleció un heredero desde entonces, sus propios herederos deben presentarse con las partidas que prueben su vínculo; si alguno otorgó poder y ese poder cesó, se otorga uno nuevo. Se denuncian los domicilios actuales. Si hay sucesiones encadenadas (un heredero fallecido cuya propia sucesión no se tramitó), se evalúa iniciarla y coordinarla con la que se retoma.
+
+- Cambio de abogado, si corresponde. Se revoca el poder anterior en el expediente o se toma intervención como nuevo patrocinante, según el caso. Usted otorga el poder desde España ante el consulado argentino o ante notario español con apostilla, o firma los escritos y los devuelve escaneados. Se explica en ¿Cómo se hace un poder para una sucesión argentina desde España?
+
+- Reconstrucción de lo que falta. Se piden las partidas que nunca se agregaron, se reiteran los oficios sin respuesta y se actualizan los informes que el juzgado exige vigentes, como el del Registro de Testamentos o el informe de dominio de los inmuebles. Las partidas argentinas se piden en línea.
+
+- Escrito de reanudación. El estudio presenta en forma electrónica el escrito que da cuenta de la situación, acompaña lo que faltaba y pide que se provea lo pendiente: la apertura, la publicación de edictos, la declaratoria o el oficio de inscripción, según la etapa en que haya quedado.
+
+- Continuación hasta el final. Dictada la declaratoria de herederos, se inscriben los bienes a nombre de los herederos o se organiza la venta. Se explica en ¿Se puede vender un inmueble en la Argentina que está a nombre de un padre fallecido?
+
+## 3. Qué documentos hacen falta
+
+Para localizar y leer el expediente.
+
+- Carátula, número de expediente y juzgado, si los conoce. Si no, el nombre completo de la persona fallecida, la fecha aproximada del fallecimiento y su último domicilio.
+
+- Cualquier papel del trámite anterior: escritos, cédulas, resoluciones, recibos de honorarios o de edictos. Orientan sobre la etapa en que quedó.
+
+- Nombre del abogado que intervino, para saber si actuó con poder o como patrocinante.
+
+De los herederos.
+
+- Documento de identidad de cada heredero y su domicilio actual. Un heredero sin DNI argentino vigente acredita su identidad con el pasaporte o el documento de identidad español.
+
+- Si falleció un heredero mientras la sucesión estaba parada: su partida de defunción y las partidas de nacimiento o de matrimonio de quienes lo suceden.
+
+- Las partidas del vínculo que nunca se hayan agregado al expediente. Las que ya están agregadas no se vuelven a presentar.
+
+Para la firma desde el exterior.
+
+- El poder nuevo, si cambia de abogado o si el anterior cesó, con facultad de aceptar la herencia y, si se piensa vender, de vender. O bien los escritos firmados y devueltos escaneados.
+
+Las partidas argentinas no vencen y se usan tal cual en el juzgado; lo que el juzgado pide actualizado son los informes (Registro de Testamentos, Registro de la Propiedad), que gestiona el estudio. La lista completa de documentos de una sucesión está en ¿Qué documentos necesito para iniciar una sucesión en la Provincia de Buenos Aires?
+
+## 4. Qué hace el estudio
+
+Espeche & Pereyra y Asociados es un estudio jurídico argentino. En la consulta inicial, por videollamada y sin arancel, el estudio escucha qué sabe usted del trámite anterior y, con esos datos, localiza el expediente y lo lee completo. Después le entrega por escrito un diagnóstico: en qué etapa quedó, qué falta, qué documentos hay que conseguir y quién los consigue, y si conviene continuar con el abogado anterior o tomar intervención. Si usted decide seguir con el estudio, prepara el poder o los escritos para la firma a distancia, pide el desarchivo, presenta la reanudación y conduce el expediente electrónico hasta la declaratoria de herederos y la inscripción o la venta de los bienes, informándole por escrito el estado de la causa. Usted sigue el expediente en línea.
+
+El estudio toma sucesiones cuyo juzgado competente está en la Provincia de Buenos Aires o en la Ciudad de Buenos Aires. Los honorarios se pactan por escrito, al mínimo de la escala arancelaria legal para sucesiones sin controversia, y no se perciben por adelantado; cuando se retoma un expediente, se pactan sobre la tarea que efectivamente falta hacer: ¿Cuánto cuesta una sucesión en la Argentina?
+
+Solicitar la consulta inicial Ver cómo funciona el servicio
+
+## Preguntas frecuentes
+
+#### ¿Hay un plazo máximo para retomar una sucesión parada?
+
+No. La ley no fija un plazo para continuar un proceso sucesorio y el artículo 313 del Código Procesal de la Provincia de Buenos Aires lo excluye de la caducidad de la instancia, que es la sanción que extingue los juicios abandonados. El tiempo transcurrido no hace perder el derecho a la herencia, que los descendientes, ascendientes y el cónyuge tienen desde el día del fallecimiento (artículo 2337 del Código Civil y Comercial). Lo que sí ocurre con los años es que cambian las circunstancias: fallecen herederos, se pierden documentos, se desactualizan los informes. Por eso conviene retomarla cuanto antes.
+
+#### ¿Sirve lo que ya se hizo en el expediente?
+
+En general, sí. Las partidas agregadas, los edictos publicados, los oficios contestados y las resoluciones dictadas conservan su validez. Lo que suele pedir el juzgado al reanudar son informes actualizados, por ejemplo del Registro de Testamentos o del Registro de la Propiedad, y la presentación de los herederos de quien falleció mientras el expediente estaba parado. Si ya se había dictado la declaratoria de herederos, se continúa directamente con la inscripción de los bienes o con la venta.
+
+#### ¿Puedo retomarla con otro abogado?
+
+Sí. Si el abogado anterior actuaba con poder, el artículo 53 del Código Procesal de la Provincia de Buenos Aires prevé que la representación cesa por revocación expresa del mandato en el expediente, y el heredero comparece por sí o designa nuevo apoderado. Si actuaba solo como patrocinante, alcanza con presentarse con la firma del nuevo abogado. El abogado anterior conserva el derecho a que se regulen sus honorarios por la tarea que cumplió, lo que no impide continuar el trámite.
+
+#### ¿Qué pasa si no sé en qué juzgado está el expediente?
+
+El juzgado es el del último domicilio de la persona fallecida (artículo 2336 del Código Civil y Comercial), así que ese dato acota la búsqueda al departamento judicial que corresponde. Con el nombre completo de la persona fallecida, el estudio localiza el expediente en el sistema de consulta de la Suprema Corte de la Provincia de Buenos Aires o del Poder Judicial de la Nación, según el caso. Si el expediente es anterior a la tramitación electrónica, puede estar en papel en el archivo del departamento judicial, y se pide su remisión al juzgado.
+
+#### ¿Qué pasa si murió otro heredero mientras la sucesión estaba parada?
+
+Sus propios herederos ocupan su lugar y deben presentarse en el expediente con las partidas que prueben su vínculo. Si ese heredero tenía bienes propios o ya le correspondía una parte de la herencia, hay que tramitar también su sucesión; en general ambas se tramitan en forma coordinada. Es el caso más frecuente en las sucesiones que quedaron paradas muchos años, y es la razón principal para no postergarlas. Se explica en Sucesión con un heredero que no aparece, no quiere firmar o ya falleció.
 
 Esta nota tiene finalidad informativa y no sustituye el asesoramiento profesional sobre un caso concreto. Las normas citadas pueden consultarse en los enlaces oficiales indicados.
 
