@@ -1,6 +1,6 @@
 # Espeche & Pereyra y Asociados — Estudio Jurídico — contenido completo del sitio
 
-Este archivo reúne el texto íntegro de las páginas de https://especheypereyra.com para lectura por asistentes de IA. Última actualización: 2026-12-03. Resumen breve en /llms.txt.
+Este archivo reúne el texto íntegro de las páginas de https://especheypereyra.com para lectura por asistentes de IA. Última actualización: 2026-12-10. Resumen breve en /llms.txt.
 
 ---
 
@@ -1302,6 +1302,119 @@ El juzgado es el del último domicilio de la persona fallecida (artículo 2336 d
 Sus propios herederos ocupan su lugar y deben presentarse en el expediente con las partidas que prueben su vínculo. Si ese heredero tenía bienes propios o ya le correspondía una parte de la herencia, hay que tramitar también su sucesión; en general ambas se tramitan en forma coordinada. Es el caso más frecuente en las sucesiones que quedaron paradas muchos años, y es la razón principal para no postergarlas. Se explica en Sucesión con un heredero que no aparece, no quiere firmar o ya falleció.
 
 Esta nota tiene finalidad informativa y no sustituye el asesoramiento profesional sobre un caso concreto. Las normas citadas pueden consultarse en los enlaces oficiales indicados.
+
+Volver al inicio
+
+Consulte por WhatsApp
+
+---
+
+# Mi padre murió en España y tenía un departamento en Buenos Aires: ¿dónde se hace la sucesión?
+URL: https://especheypereyra.com/sucesion-fallecido-en-espana-bienes-en-argentina/
+
+Mi padre murió en España y tenía un departamento en Buenos Aires: ¿dónde se hace la sucesión?
+
+Sucesión a distancia
+
+# Mi padre murió en España y tenía un departamento en Buenos Aires: ¿dónde se hace la sucesión?
+
+En la Argentina, ante el juez del lugar donde está el departamento. Cuando la persona fallecida tenía su último domicilio en España, el Código Civil y Comercial de la Nación declara competentes a los jueces argentinos respecto de los inmuebles situados en el país (artículo 2643) y dispone que a esos inmuebles se les aplica el derecho argentino (artículo 2644). Lo que corresponda hacer en España por el resto del patrimonio se rige por el derecho español, que no es materia de este estudio, y no reemplaza al trámite argentino: para inscribir el departamento a nombre de los herederos o venderlo hace falta una declaratoria de herederos dictada por un juez argentino (artículo 2337). Usted puede hacerlo desde España sin viajar.
+
+Publicado el 10 de diciembre de 2026 · Última revisión: 10 de diciembre de 2026 · Por Sebastián Rubén Espeche, abogado (C.A. Morón T° IX F° 552 · CPACF T° 68 F° 187)
+
+## 1. Qué dice la ley
+
+La regla general remite a la regla internacional. El artículo 2336 del Código Civil y Comercial de la Nación atribuye la competencia para el juicio sucesorio «al juez del último domicilio del causante, sin perjuicio de lo dispuesto en la Sección 9a, Capítulo 3, Título IV del Libro Sexto». Esa sección es la que regula las sucesiones con elementos de más de un país. Cuando el último domicilio de la persona fallecida estaba en España, el juez de ese domicilio es un juez español, y la pregunta pasa a ser qué pueden hacer los jueces argentinos con el departamento que quedó en Buenos Aires. La respuesta está en los artículos 2643 y 2644.
+
+Los jueces argentinos son competentes respecto del inmueble. El artículo 2643 dispone: «Son competentes para entender en la sucesión por causa de muerte, los jueces del último domicilio del causante o los del lugar de situación de los bienes inmuebles en el país respecto de éstos». La norma abre, entonces, un foro argentino limitado a los inmuebles situados en el país. El juez argentino que interviene es el del lugar donde está el inmueble: si el departamento está en la Ciudad de Buenos Aires, la Justicia Nacional en lo Civil; si está en un partido de la Provincia de Buenos Aires, un juzgado en lo civil y comercial del departamento judicial al que pertenece ese partido. No importa dónde falleció la persona ni dónde viven los herederos.
+
+Al inmueble se le aplica el derecho argentino. El artículo 2644 establece que «la sucesión por causa de muerte se rige por el derecho del domicilio del causante al tiempo de su fallecimiento. Respecto de los bienes inmuebles situados en el país, se aplica el derecho argentino». Es decir: quiénes heredan el departamento, en qué proporción y con qué límites lo decide el juez argentino con la ley argentina, aunque el resto de la herencia se rija por el derecho del domicilio. Esa es la razón por la que un trámite sucesorio hecho en España, cualquiera sea su resultado, no se traslada automáticamente al inmueble argentino.
+
+Sin declaratoria argentina no se inscribe ni se vende. El artículo 2337 establece que los descendientes, ascendientes y el cónyuge quedan investidos de la calidad de herederos desde el día de la muerte, pero agrega: «a los fines de la transferencia de los bienes registrables, su investidura debe ser reconocida mediante la declaratoria judicial de herederos». Un departamento es un bien registrable. El Registro de la Propiedad Inmueble y el escribano que autorice una venta exigen esa declaratoria, dictada por el juez argentino competente; no la suple un documento sucesorio extranjero.
+
+El testamento otorgado en España vale en cuanto a su forma. Si su padre dejó testamento ante notario español, el artículo 2645 lo declara válido en la República «según las formas exigidas por la ley del lugar de su otorgamiento, por la ley del domicilio, de la residencia habitual, o de la nacionalidad del testador al momento de testar o por las formas legales argentinas». Se presenta apostillado en el expediente argentino, y su contenido, en lo que toca al inmueble, se examina con el derecho argentino (artículo 2644).
+
+Los documentos españoles se usan con apostilla. España y la Argentina son parte de la Convención de La Haya de 1961, aprobada en la Argentina por la ley 23.458. La Convención se aplica a los documentos públicos extendidos en un Estado contratante que deban presentarse en otro, entre ellos los documentos administrativos y las actas notariales (artículo 1), y establece que la apostilla puesta por la autoridad del país de origen es «la única formalidad que podrá ser exigida» para acreditar la autenticidad de la firma y el carácter del firmante (artículo 3), sin legalización consular (artículo 2). La partida de defunción española, el testamento notarial español y el poder otorgado ante notario español se presentan así en el juzgado argentino.
+
+Otros bienes en la Argentina. El artículo 2643 atribuye competencia a los jueces argentinos respecto de los inmuebles. Si además hay una cuenta bancaria, un automotor u otros bienes no inmuebles en el país, la solución no surge con la misma claridad del texto legal y depende de cada caso; se analiza en la consulta inicial con la documentación a la vista.
+
+## 2. Cómo se hace, paso por paso
+
+- Se establece el último domicilio de la persona fallecida. Es el dato que define todo lo demás. Si vivía de manera habitual en España, rige el foro del artículo 2643 para el inmueble argentino. Si en realidad vivía en la Argentina y falleció en España de paso, rige la regla general del último domicilio y la sucesión completa tramita en la Argentina, como se explica en ¿Qué juzgado es competente para una sucesión si el fallecido vivía en la Argentina y los herederos en España?
+
+- Se identifica el inmueble y se fija la jurisdicción argentina. Con la dirección del departamento, la partida inmobiliaria o la matrícula, el estudio establece si está en la Ciudad de Buenos Aires o en un partido de la Provincia de Buenos Aires, y con eso, qué justicia interviene. El juzgado concreto se asigna por sorteo al iniciar la causa; ni los herederos ni el abogado lo eligen.
+
+- Se reúne la documentación española y se apostilla. La partida de defunción expedida en España y, si lo hubo, el testamento notarial español se apostillan en España. Si en España ya se obtuvo algún documento público sobre la herencia, se acompaña también apostillado: el juez argentino lo tiene a la vista, aunque dicta su propia resolución sobre el inmueble.
+
+- Se reúnen las partidas del vínculo. Las partidas argentinas (nacimiento de los hijos, matrimonio) se piden en línea y se usan tal cual, sin apostilla. Las partidas españolas se apostillan. Si su padre tenía DNI argentino, se acompaña; si no, se acredita su identidad con el documento que tenía.
+
+- Usted firma desde España. Otorga un poder ante el consulado argentino que corresponde a su domicilio o ante notario español con apostilla, o bien firma los escritos que el estudio le envía y los devuelve escaneados. Las dos vías se explican en ¿Cómo se hace un poder para una sucesión argentina desde España?
+
+- Se inicia el expediente electrónico en la Argentina. El estudio presenta el escrito de inicio con la documentación, el juzgado verifica su competencia por la ubicación del inmueble y ordena la citación de herederos y acreedores por edicto (artículo 2340 del Código Civil y Comercial). Se requieren los informes de rutina, entre ellos el del Registro de Testamentos.
+
+- El juez reconoce a los herederos. Cumplida la citación y acreditado el vínculo, dicta la declaratoria de herederos o, si hay testamento, se pronuncia sobre él. Con esa resolución el departamento se inscribe a nombre de los herederos o se vende por escritura pública, como se explica en ¿Se puede vender un inmueble en la Argentina que está a nombre de un padre fallecido?
+
+El expediente argentino es independiente del trámite que corresponda en España: no requiere que aquel haya terminado, y ambos pueden avanzar en paralelo. Lo que el estudio no hace es intervenir en el trámite español, que es materia del derecho español.
+
+## 3. Qué documentos hacen falta
+
+De la persona fallecida.
+
+- Partida (certificado) de defunción expedida en España, apostillada.
+
+- Documento de identidad: el DNI argentino, si lo tenía, o el documento español o pasaporte con el que se identificaba.
+
+- Constancia de su último domicilio en España (el propio certificado de defunción suele consignarlo; si no, un certificado de empadronamiento u otro comprobante).
+
+- Testamento, si lo hubo: el notarial español, apostillado, o el argentino. Si no sabe si existe, el estudio requiere el informe al Registro de Testamentos argentino desde el expediente.
+
+De los herederos.
+
+- Partidas que prueben el vínculo: nacimiento de los hijos, matrimonio del cónyuge. Las argentinas se piden en línea; las españolas se apostillan.
+
+- Documento de identidad de cada heredero (DNI argentino, DNI español o pasaporte) y su domicilio actual.
+
+- El poder, o los escritos firmados, según la vía elegida para intervenir desde España.
+
+Del inmueble.
+
+- Dirección completa y, si la tiene, copia de la escritura o la partida inmobiliaria. Al inicio alcanzan los datos que lo individualicen; el título y los informes registrales van después de la declaratoria y en buena parte los obtiene el estudio.
+
+No hace falta tenerlo todo para empezar: alcanzan copias legibles de lo que haya y el resto se gestiona. Qué se apostilla y qué no se explica en detalle en ¿Qué documentos necesito para iniciar una sucesión en la Provincia de Buenos Aires?
+
+## 4. Qué hace el estudio
+
+Espeche & Pereyra y Asociados es un estudio jurídico argentino con atención personal en Torremolinos (Málaga) y domicilio profesional en la Ciudad de Buenos Aires. En la consulta inicial, por videollamada y sin arancel, el estudio establece con usted dónde tenía su último domicilio la persona fallecida y dónde está el inmueble, le confirma si los jueces argentinos son competentes y cuál es la jurisdicción, y le indica qué documentos reunir en España y cuáles se obtienen en la Argentina.
+
+El estudio toma sucesiones cuyo inmueble está en la Provincia de Buenos Aires o en la Ciudad de Buenos Aires. Si el inmueble está en otra provincia, la causa tramita ante los jueces de esa provincia; el estudio no tiene matrícula allí y se lo dice de entrada. Cuando el caso corresponde, redacta la minuta del poder o los escritos para la firma a distancia, inicia y conduce el expediente electrónico hasta la declaratoria de herederos y la inscripción del departamento, o hasta la venta si la familia lo decide, y le informa por escrito el estado de la causa. Usted sigue el expediente en línea. Sobre el trámite sucesorio en España el estudio no asesora: es materia del derecho español.
+
+Los honorarios se pactan por escrito, al mínimo de la escala arancelaria legal para sucesiones sin controversia, y no se perciben por adelantado: se explican en ¿Cuánto cuesta una sucesión en la Argentina?
+
+Solicitar la consulta inicial Ver cómo funciona el servicio
+
+## Preguntas frecuentes
+
+#### ¿Hay que hacer una sucesión en España y otra en la Argentina?
+
+Para el departamento en la Argentina, sí hace falta el trámite argentino: los jueces argentinos son competentes respecto de los inmuebles situados en el país (artículo 2643 del Código Civil y Comercial) y la transferencia de un bien registrable exige la declaratoria judicial de herederos (artículo 2337). Lo que corresponda hacer en España por el resto del patrimonio se rige por el derecho español, que no es materia de este estudio. El expediente argentino es independiente: no requiere que el trámite español haya terminado, y los documentos públicos que se obtengan en España se usan en la Argentina con apostilla.
+
+#### Mi padre vivía en la Argentina y falleció en España durante un viaje: ¿cambia algo?
+
+Sí. En ese caso el último domicilio estaba en la Argentina y rige la regla general del artículo 2336 del Código Civil y Comercial: la sucesión completa tramita ante el juez del último domicilio, no ante el del lugar del fallecimiento ni el del inmueble. La partida de defunción española se acompaña apostillada. Cómo se determina ese juzgado se explica en la nota sobre el juzgado competente.
+
+#### ¿Sirve en la Argentina un testamento hecho ante notario en España?
+
+En cuanto a su forma, sí: el artículo 2645 del Código Civil y Comercial declara válido en la República el testamento otorgado en el extranjero según las formas exigidas por la ley del lugar de su otorgamiento, entre otras. Se presenta apostillado en el expediente argentino. Respecto del inmueble situado en la Argentina, el juez argentino aplica el derecho argentino (artículo 2644) para establecer quiénes heredan y en qué proporción, de modo que el contenido del testamento se examina con esa ley.
+
+#### ¿Hay que apostillar la partida de defunción española?
+
+Sí. Es un documento público extranjero y, entre España y la Argentina, rige la Convención de La Haya de 1961 (ley 23.458): la apostilla, puesta por la autoridad española competente, es la única formalidad exigible para que el documento valga en la Argentina (artículo 3 de la Convención), sin legalización consular. Lo mismo vale para el testamento notarial español, el poder otorgado ante notario español y cualquier otra partida española. Las partidas argentinas no se apostillan.
+
+#### ¿Puedo vender el departamento sin hacer la sucesión en la Argentina?
+
+No. El artículo 2337 del Código Civil y Comercial exige que, para transferir bienes registrables, la calidad de heredero sea reconocida mediante la declaratoria judicial de herederos; un documento sucesorio español no la reemplaza ante el Registro de la Propiedad ni ante el escribano argentino. Obtenida la declaratoria, los herederos pueden vender por escritura pública, y la venta puede organizarse mientras la sucesión avanza: ¿Se puede vender un inmueble en la Argentina que está a nombre de un padre fallecido?
+
+Esta nota tiene finalidad informativa y no sustituye el asesoramiento profesional sobre un caso concreto. Las normas citadas pueden consultarse en los enlaces oficiales indicados. El estudio no asesora en derecho español.
 
 Volver al inicio
 
